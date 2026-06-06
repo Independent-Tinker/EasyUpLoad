@@ -1,0 +1,13 @@
+{
+  "name": "easy-upload-server",
+  "version": "1.0.0",
+  "description": "Simple network upload server for movies and series.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "multer": "^1.4.5-lts.1"
+  }
+}
